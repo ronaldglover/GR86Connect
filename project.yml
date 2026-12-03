@@ -1,0 +1,31 @@
+name: GR86Connect
+options:
+  deploymentTarget:
+    iOS: '17.0'
+targets:
+  GR86Connect:
+    type: application
+    platform: iOS
+    sources: [Sources]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.gr86connect.personal
+        SWIFT_VERSION: '5.0'
+        TARGETED_DEVICE_FAMILY: '1'
+        GENERATE_INFOPLIST_FILE: NO
+        CODE_SIGNING_ALLOWED: NO
+    info:
+      path: Generated/Info.plist
+      properties:
+        CFBundleDisplayName: GR86 Connect
+        CFBundleShortVersionString: '1.0'
+        CFBundleVersion: '1'
+        UILaunchScreen: {}
+        NSBluetoothAlwaysUsageDescription: Find nearby vehicle accessories.
+        NSLocationWhenInUseUsageDescription: Save your parking location.
+        NSFaceIDUsageDescription: Protect your vehicle dashboard.
+schemes:
+  GR86Connect:
+    build:
+      targets:
+        GR86Connect: all
